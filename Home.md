@@ -1,16 +1,13 @@
-# Egg, exactly — The Collection Site Wiki
+# Egg, exactly — The Collection
 
-Welcome to the documentation Wiki for **Egg, exactly — the collection** (`sumoward/egg-timer-site`), the static showcase hub for Brian Ward's multi-platform egg timer series (Chrome, Android, Web PWA, and upcoming surfaces).
+A static showcase for the egg timer series with real app captures, install links, cooking instructions and a lightweight timer preview.
 
-Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumoward.github.io)** — exploring how one tiny product translates across every computing surface.
+## Pages
 
-## Quick Navigation
+- [Setup and Build](https://github.com/sumoward/egg-timer-site/wiki/Setup-and-Build) — Install and build from source.
+- [Topics and Structure](https://github.com/sumoward/egg-timer-site/wiki/Topics-and-Structure) — Find the main files and see how they work together.
+- [Usage](https://github.com/sumoward/egg-timer-site/wiki/Usage) — Use the timer and start the ice bath.
+- [Testing](https://github.com/sumoward/egg-timer-site/wiki/Testing) — Run the checks and see what was verified.
+- [AI Lessons Learned](https://github.com/sumoward/egg-timer-site/wiki/AI-Lessons-Learned) — See what review, CI and platform testing taught the agent.
 
-- **[Overview and Setup](Overview-and-Setup)** — Data-driven `apps.json` catalog, static site files (`index.html`, `site.js`, `timer.js`), and Node tests
-- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Data-driven catalogs (`apps.json`), preventing dead links on coming-soon items, and testing static hubs
-
-## What Was Explored Here
-
-- Driving the multi-platform showcase from a single structured `apps.json` manifest so available apps and coming-soon slots stay consistent
-- Avoiding dead links and premature store-listing claims across 11 planned surfaces
-- Pairing a static showcase with an interactive embedded timer preview (`timer.js`) and automated link/data tests (`test/`)
+[Source repository](https://github.com/sumoward/egg-timer-site)
